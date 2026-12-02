@@ -1,0 +1,18 @@
+{
+  "name": "scikit_fem",
+  "version": "1.0.0",
+  "title": "مكتبة scikit_fem للغة APL",
+  "description": "العناصر المنتهية. كلمات عربية للغة APL تلف حزمة skfem.",
+  "entry": "scikit_fem_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "scikit-fem"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "scikit_fem"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-scikit_fem"
+}
